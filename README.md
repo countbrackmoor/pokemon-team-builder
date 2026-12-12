@@ -34,3 +34,7 @@ Work in progress. Offensive analysis is STAB-only (no moveset awareness yet). Ba
 ## Note on the repo/URL name
 
 The repo and live URL keep the `pokemon-team-builder` name for stability — only the display name and hub listing changed to PokéTeamer.
+
+## Icon
+
+`icons/icon.svg` is the source (six-slot hex team ring circled by the 18 type colours). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
